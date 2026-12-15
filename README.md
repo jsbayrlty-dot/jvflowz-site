@@ -7,7 +7,7 @@ Landing page for JvFlowz Pa' Dios (Legazia Music Group), hosted on GitHub Pages.
 - `CNAME`: custom domain `jvflowz.com`
 
 ## To-do
-- Dec 17: add the Mailchimp "Get new music first" signup form (spot marked in `index.html`).
+- ✅ Dec 15: "Get new music first" signup added. Posts to Mailchimp audience "JvFlowz Pa' Dios" (separate from realty).
 - Dec 18: point the "Which Side Wins" Spotify button to the single's Spotify link and change "Sale el 18 de diciembre" to "Out now".
 
 ## DNS (GoDaddy → jvflowz.com)

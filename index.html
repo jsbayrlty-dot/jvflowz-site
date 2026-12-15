@@ -137,7 +137,41 @@
     <p class="serif" style="font-size:22px;font-style:italic;color:var(--gold)">JvFlowz Pa' Dios</p>
   </section>
 
-  <!-- EMAIL SIGNUP: goes here once the Mailchimp "Get new music first" form code is ready (task on Dec 17). -->
+  <!-- EMAIL SIGNUP: Mailchimp audience "JvFlowz Pa' Dios" (separate from realty), embedded form "jvflowz.com signup" -->
+  <section aria-labelledby="signup-h" class="card-gold" style="gap:12px">
+    <p class="eyebrow">Get new music first</p>
+    <h2 id="signup-h" class="serif big" style="color:var(--gold)">Sé el primero en escucharla</h2>
+    <p style="margin:0;font-size:15px;line-height:1.55;color:var(--soft)">Nueva música, estrenos y el álbum de Viernes Santo, directo a tu email. Pa' Dios sea la Gloria.</p>
+    <form id="mc-form" action="https://jsbayrealty.us17.list-manage.com/subscribe/post?u=9fb7bee783b0e5da96771cca3&amp;id=09cd4f4891&amp;f_id=003bf2e0f0" method="post" target="_blank" novalidate style="display:flex;flex-direction:column;gap:10px;margin-top:6px">
+      <label for="mce-EMAIL" style="position:absolute;left:-9999px">Email</label>
+      <input type="email" name="EMAIL" id="mce-EMAIL" required autocomplete="email" placeholder="Tu email / Your email" style="min-height:54px;border-radius:999px;border:1.5px solid var(--line-2);background:var(--bg);color:var(--ink);font:inherit;font-size:16px;padding:0 20px;text-align:center">
+      <div aria-hidden="true" style="position:absolute;left:-5000px"><input type="text" name="b_9fb7bee783b0e5da96771cca3_09cd4f4891" tabindex="-1" value=""></div>
+      <button type="submit" class="btn btn-gold" style="border:0;cursor:pointer;font-family:inherit">Avísame / Notify me</button>
+      <p id="mc-msg" role="status" style="margin:0;min-height:20px;font-size:14px;color:var(--gold-l)"></p>
+    </form>
+    <p style="margin:0;font-size:12px;color:var(--muted)">Sin spam. Te puedes salir cuando quieras.</p>
+  </section>
+  <script>
+  (function(){
+    var f=document.getElementById('mc-form'),m=document.getElementById('mc-msg'),e=document.getElementById('mce-EMAIL');
+    f.addEventListener('submit',function(ev){
+      ev.preventDefault();
+      var v=e.value.trim();
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){m.textContent='Escribe un email válido / Enter a valid email';return;}
+      m.textContent='Enviando…';
+      var cb='mcCb'+Date.now(),s=document.createElement('script');
+      window[cb]=function(r){
+        delete window[cb];s.remove();
+        if(r&&r.result==='success'){m.textContent='¡Listo! Bendiciones 🙏 You\'re in.';f.reset();}
+        else if(r&&/already subscribed/i.test(r.msg||'')){m.textContent='Ya estás en la lista. You\'re already in 🙌';}
+        else{m.textContent='Algo falló. Try again in a moment.';}
+      };
+      s.onerror=function(){m.textContent='Algo falló. Try again in a moment.';};
+      s.src=f.action.replace('/post?','/post-json?')+'&EMAIL='+encodeURIComponent(v)+'&b_9fb7bee783b0e5da96771cca3_09cd4f4891=&c='+cb;
+      document.body.appendChild(s);
+    });
+  })();
+  </script>
 
   <!-- TEASER -->
   <section style="display:flex;flex-direction:column;align-items:center;gap:10px;padding:36px 22px;border-radius:18px;border:1px solid var(--line-2);background:var(--navy);text-align:center">
