@@ -162,8 +162,8 @@
       var cb='mcCb'+Date.now(),s=document.createElement('script');
       window[cb]=function(r){
         delete window[cb];s.remove();
-        if(r&&r.result==='success'){m.textContent='¡Listo! Bendiciones 🙏 You\'re in.';f.reset();}
-        else if(r&&/already subscribed/i.test(r.msg||'')){m.textContent='Ya estás en la lista. You\'re already in 🙌';}
+        if(r&&r.result==='success'){m.textContent='¡Listo! Bendiciones 🙏🏽 You\'re in.';f.reset();}
+        else if(r&&/already subscribed/i.test(r.msg||'')){m.textContent='Ya estás en la lista. You\'re already in 🙌🏽';}
         else{m.textContent='Algo falló. Try again in a moment.';}
       };
       s.onerror=function(){m.textContent='Algo falló. Try again in a moment.';};
